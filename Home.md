@@ -94,13 +94,3 @@ If your puzzle should **not** be considered complete when all elements are activ
 * Add the `OnPuzzleSolved` event to your custom manager's Event Graph and add functionality to it to change what happens when the puzzle is solved
 
 * Add the `CheckPuzzleCompletion` event to your custom manager's Event Graph and add functionality to it to change the conditions for puzzle completion (call `OnPuzzleSolved` when the conditions are met)
-
-# Pages
-## Master Actors
-There are two master actors in the plugin: **PM_PuzzleManagerMaster** and **PE_PuzzleElementMaster**
-
-## Managers
-## Elements
-### Dispatchers
-### Listeners
-
