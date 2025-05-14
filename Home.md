@@ -11,7 +11,7 @@ This guide provides detailed explanations of each feature introduced by the fram
 
 * Practical example use cases
 
-Whether you're a beginner or an experienced developer, this documentation will help you make the most of the Modular Puzzle Framework in Unreal Engine 5.
+Whether you're a beginner or an experienced developer, this documentation will help you make the most of the **Modular Puzzle Framework** in Unreal Engine 5.
 
 # Basic Usage
 **Getting Started with the Modular Puzzle Framework (MPF)**<br/>
