@@ -69,6 +69,8 @@ When creating custom elements, you can choose between two types:
 
 These roles allow for inter-element communication, even across different managers.
 
+> **Note**: Just like managers, elements added through the EUW will be organized under a folder named Puzzles in the World Outliner.
+
 ## Modifying Elements
 
 To edit an element’s properties, use the **Modify Element** button:
