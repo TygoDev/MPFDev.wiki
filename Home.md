@@ -28,6 +28,9 @@ When opened, the utility displays several key elements:
 
 * A **Modify an Element** button
 
+![image](https://github.com/user-attachments/assets/91a6fcfe-6d0c-4c35-a80c-296d1d7f3321)<br/>
+_Blank **PuzzleFramework** Editor Utility Widget_
+
 ## Puzzle Managers
 Every puzzle requires a **manager** — an actor responsible for overseeing the puzzle’s core logic and functionality.
 
@@ -49,6 +52,9 @@ Clicking **Add Manager** opens a window where you can:
 
 * Optionally, rename the manager to something more descriptive (e.g., `Room1Sequence`)
 
+![image](https://github.com/user-attachments/assets/1864999b-006c-4f4a-a6b4-a985f2fc0787)<br/>
+_Blank **Add Manager** pop-up window_
+
 > **Note**: Managers added through the EUW will be organized under a folder named Puzzles in the World Outliner.
 
 **Important**: Do not modify the example managers directly, as changes will affect all instances of that manager. Instead, duplicate the manager in your Content Browser and modify the copy. This duplicate will also be selectable via the **Add Existing Manager** option.
@@ -69,6 +75,9 @@ When creating custom elements, you can choose between two types:
 
 These roles allow for inter-element communication, even across different managers.
 
+![image](https://github.com/user-attachments/assets/962151eb-a628-4b4a-aed6-92fbf0700393)<br/>
+_Blank **Add Element** pop-up window_
+
 > **Note**: Just like managers, elements added through the EUW will be organized under a folder named Puzzles in the World Outliner.
 
 ## Modifying Elements
@@ -82,6 +91,9 @@ To edit an element’s properties, use the **Modify Element** button:
 * If the element is a Listener, you can link it to one or more Dispatchers
 
   * All linked dispatchers must be active for the listener to activate
+
+![image](https://github.com/user-attachments/assets/6f96d111-62f0-4f89-9315-5094eba56a9f)<br/>
+_**Modify an Element** pop-up window with example element "PE_MovingPlatform" and it's editable variables_
 
 ## Puzzle Completion Logic
 
