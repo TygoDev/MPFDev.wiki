@@ -10,6 +10,11 @@ The framework includes a **master Puzzle Manager** object that provides default 
 This page will walk you through everything related to the base puzzle manager and guide you on how to create, customize, and implement your own puzzle managers in your projects.
 
 ## Functions
+
+> **Tip:**  
+> If you want to **keep the base functionality** from a master actor, right-click the function's node and choose  
+> **"Add Call to Parent Function"**
+
 ### `CheckPuzzleCompletion`
 
 This function is called by a **puzzle element** in the manager's `PuzzleElements` array whenever its **active state** is set to `true`.  
@@ -28,11 +33,24 @@ To override this logic in a **custom manager**:
 > **Important:**  
 > In order for `OnPuzzleSolved` to be triggered, your custom logic **must** call the function manually at the end of its execution chain.
 
-> **Tip:**  
-> If you want to **keep the base functionality** from the master manager, right-click the `CheckPuzzleCompletion` node and choose  
-> **"Add Call to Parent Function"**
+<br/>
 
-### OnPuzzleSolved
+### `OnPuzzleSolved`
+
+By default, this function is called when all conditions are met within the `CheckPuzzleCompletion` function.  
+The base manager implementation sets the `bIsSolved` boolean to `true` and calls a `Print String` to remind you to override `OnPuzzleSolved` with your own logic.
+
+---
+
+#### Customization
+
+To customize this function:
+
+1. Open your custom manager’s **Event Graph**
+2. Add the `OnPuzzleSolved` **event**
+3. Extend the logic from its **execution pin** to define what should happen when the puzzle is completed
+
+
 ### CheckForEmptyElements
 ### OnElementActivateStateChanged
 ## Variables
