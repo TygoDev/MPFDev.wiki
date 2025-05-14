@@ -13,8 +13,92 @@ Practical example use cases
 
 Whether you're a beginner or an experienced developer, this documentation will help you make the most of the Modular Puzzle Framework in Unreal Engine 5.
 
+# Basic usage
+**Getting Started with the Modular Puzzle Framework (MPF)**<br/>
+
+Once the Modular Puzzle Framework (MPF) is installed, you’ll have access to a collection of modular components and example actors that can be used to create your own puzzles. To begin using the framework, start by launching the **PuzzleFramework** Editor Utility Widget (EUW), located in the `EUWs` folder of the plugin.<br/>
+
+When opened, the utility displays several key elements:
+
+* **Add Manager** button
+
+* **Add Element** button
+
+* **Details Panel**, featuring a dropdown labeled **Puzzle Manager to Edit** and a list of current puzzle elements
+
+* A **Modify an Element** button
+
+## Puzzle Managers
+Every puzzle requires a **manager** — an actor responsible for overseeing the puzzle’s core logic and functionality.
+
+To work with a manager:
+
+1. Select an existing manager from the **Puzzle Manager to Edit** dropdown, or
+
+2. Add a new **manager** using the **Add Manager** button.
+
+Clicking **Add Manager** opens a window where you can:
+
+* Choose an existing manager from your project (e.g., `PM_SequencePuzzle`)
+
+* Create a new custom manager, either:
+
+  * By adding it directly to the game world, or
+
+  * By creating it in your project files for later use
+
+* Optionally, rename the manager to something more descriptive (e.g., `Room1Sequence`)
+
+> **Note**: Managers added through the EUW will be organized under a folder named Puzzles in the World Outliner.
+
+**Important**: Do not modify the example managers directly, as changes will affect all instances of that manager. Instead, duplicate the manager in your Content Browser and modify the copy. This duplicate will also be selectable via the **Add Existing Manager** option.
+
+## Adding Puzzle Elements
+
+With a manager in place, you can add puzzle elements using the **Add Element** button. You have two options:
+
+* Select an existing puzzle element actor from your project
+
+* Create a custom puzzle element
+
+When creating custom elements, you can choose between two types:
+
+* **Dispatcher** – sends events to listeners
+
+* **Listener** – responds to dispatchers
+
+These roles allow for inter-element communication, even across different managers.
+
+## Modifying Elements
+
+To edit an element’s properties, use the **Modify Element** button:
+
+* Select the in-world element to edit
+
+* Change editable variables directly
+
+* If the element is a Listener, you can link it to one or more Dispatchers
+
+  * All linked dispatchers must be active for the listener to activate
+
+## Puzzle Completion Logic
+
+Puzzle completion is determined by your own logic. By default:
+
+* The manager fires an event named `OnPuzzleSolved` when **all associated elements are active**
+
+### Customizing Puzzle Behaviour
+
+If your puzzle should **not** be considered complete when all elements are active, or if you want to change what happens when a puzzle is solved:
+
+* Add the `OnPuzzleSolved` event to your custom manager's Event Graph and add functionality to it to change what happens when the puzzle is solved
+
+* Add the `CheckPuzzleCompletion` event to your custom manager's Event Graph and add functionality to it to change the conditions for puzzle completion (call `OnPuzzleSolved` when the conditions are met)
+
 # Pages
 ## Master Actors
+There are two master actors in the plugin: **PM_PuzzleManagerMaster** and **PE_PuzzleElementMaster**
+
 ## Managers
 ## Elements
 ### Dispatchers
