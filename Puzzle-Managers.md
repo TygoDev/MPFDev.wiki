@@ -11,6 +11,13 @@ This page will walk you through everything related to the base puzzle manager an
 
 ## Functions
 ### CheckPuzzleCompletion
+A function called by a **puzzle element** in the manager's `PuzzleElements` array when it's active state is set to true to check if the puzzle is solved, by default the master manager checks if all elements are set to active before calling `OnPuzzleSolved`.
+
+**Customisation**
+To customise this function in a custom manager add the `CheckPuzzleCompletion` event to the custom manager's Event Graph and add functionality extending from it's execution pin.
+
+
+
 ### OnPuzzleSolved
 ### CheckForEmptyElements
 ### OnElementActivateStateChanged
