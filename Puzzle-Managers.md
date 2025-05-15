@@ -22,7 +22,7 @@ By default, the base (master) puzzle manager checks whether **all elements** in 
 
 ---
 
-#### Customization
+#### Customisation
 
 To override this logic in a **custom manager**:
 
@@ -42,7 +42,7 @@ The base manager implementation sets the `bIsSolved` boolean to `true` and calls
 
 ---
 
-#### Customization
+#### Customisation
 
 To customise this function:
 
@@ -59,7 +59,7 @@ This prevents errors when looping through the list during puzzle evaluation.
 
 ---
 
-#### Customization
+#### Customisation
 
 It is recommended to **leave this function as-is**.  
 Customizing it is generally unnecessary and may introduce unexpected behaviour.
@@ -79,7 +79,7 @@ It is primarily intended as a **development aid** and is not used in core logic 
 
 ---
 
-#### Customization
+#### Customisation
 
 To use this function in your own logic:
 
