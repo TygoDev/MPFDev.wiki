@@ -12,7 +12,7 @@ This page will walk you through everything related to the base puzzle manager an
 ## Functions
 
 > **Tip:**  
-> If you want to **keep the base functionality** from a master actor, right-click the function's node and choose  
+> If you want to **keep the base functionality** from a function on the master actor, right-click the function's node and choose  
 > **"Add Call to Parent Function"**
 
 ### `CheckPuzzleCompletion`
@@ -50,10 +50,57 @@ To customize this function:
 2. Add the `OnPuzzleSolved` **event**
 3. Extend the logic from its **execution pin** to define what should happen when the puzzle is completed
 
+<br/>
 
-### CheckForEmptyElements
-### OnElementActivateStateChanged
+### `CheckForEmptyElements`
+
+This function checks the manager’s `PuzzleElements` array for any `None` (empty) entries and removes them.  
+This prevents errors when looping through the list during puzzle evaluation.
+
+---
+
+#### Customization
+
+It is recommended to **leave this function as-is**.  
+Customizing it is generally unnecessary and may introduce unexpected behaviour.
+
+<br/>
+
+### `OnElementActivateStateChanged`
+
+This function is called by a puzzle element when its **active state changes**.  
+It notifies the manager of the change by providing:
+
+- The element that changed
+- The element’s new active state (`true` or `false`)
+
+By default this function simply prints a message to inform the developer about the element and its new state.  
+It is primarily intended as a **development aid** and is not used in core logic by default.
+
+---
+
+#### Customization
+
+To use this function in your own logic:
+
+1. Open your custom manager’s **Event Graph**
+2. Add the `OnElementActivateStateChanged` **event**
+3. Extend from the execution pin to implement custom behaviour (e.g., conditional logic, early puzzle failure, visual feedback, etc.)
+
 ## Variables
-### bIsSolved
-### PuzzleElements
-### bAllActive
+
+### `bIsSolved`
+A boolean that indicates whether the puzzle has been completed.  
+Set to `true` when the puzzle meets its completion conditions (e.g., all elements are active).
+
+---
+
+### `PuzzleElements`
+An array containing all puzzle elements associated with this manager.  
+These elements make up the full structure of the puzzle and are used in logic such as completion checks.
+
+---
+
+### `bAllActive`
+A boolean that indicates whether **all** elements in the `PuzzleElements` array are currently active.  
+Useful for determining puzzle state at a glance or during custom logic execution.
