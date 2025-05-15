@@ -130,7 +130,7 @@ By default, `OnActivated` performs logic based on the element’s **type**:
   Sets `IsActive` to `true`.
 
 - **Dispatcher**:  
-  Loops through the dispatcher’s list of listeners and calls `Activate` on each one.
+  Sets `IsActive` to `true` and loops through the dispatcher’s list of listeners and calls `Activate` on each one.
 
 After this type-specific behaviour, it calls `OnElementActiveStateChanged` on the attached puzzle manager to report the activation state change.
 
@@ -162,7 +162,7 @@ The default behaviour depends on the element’s **type**:
   Sets `IsActive` to `false`.
 
 - **Dispatcher**:  
-  Loops through the dispatcher’s list of listeners and calls `Deactivate` on each one.
+  Sets `IsActive` to `false` and loops through the dispatcher’s list of listeners and calls `Deactivate` on each one.
 
 After performing the relevant logic, it calls `OnElementActiveStateChanged` on the attached puzzle manager to report the deactivation.
 
@@ -178,8 +178,68 @@ If you do, it is **strongly recommended** to call the **parent implementation** 
 
 > If your custom logic replaces the default behaviour entirely (e.g., selectively deactivating listeners), be sure to call `OnElementActiveStateChanged` manually to maintain manager synchronization.
 
-### CanActivate
-### CanDeactivate
+<br/>
+
+### `CanActivate`
+
+This function is called immediately after `Activate`, and determines whether the puzzle element is **allowed to activate**.
+
+---
+
+#### Default Behaviour
+
+The result depends on the element’s **type**:
+
+- **Dispatcher**:  
+  Always returns `true` by default. Dispatchers are free to activate when triggered.
+
+- **Listener**:  
+  Returns `true` **only if all associated dispatchers are active**.  
+  If any dispatcher is inactive, `CanActivate` returns `false`, preventing the element from activating.
+
+If `CanActivate` returns `false`, the `OnActivated` function is **not** called, and the element's active state remains `false`.
+
+---
+
+#### Customisation
+
+You can override this function in your custom element.  
+If you wish to keep the **default listener logic** (requiring all dispatchers to be active), it is recommended to include a **call to the parent function** (`Call to Parent Function`) and build your additional logic around it.
+
+> Customising `CanActivate` is a clean way to introduce more complex activation conditions without altering the rest of the activation flow.
+
+<br/>
+
+### `CanDeactivate`
+
+This function is called immediately after `Deactivate` and determines whether the puzzle element is **allowed to deactivate**.
+
+---
+
+#### Default Behaviour
+
+The behaviour depends on the element’s **type**:
+
+- **Dispatcher**:  
+  Returns `true` by default. Dispatchers can always deactivate unless custom logic is added.
+
+- **Listener**:  
+  Loops through its list of attached dispatchers.  
+  It returns `true` **only if at least one of its dispatchers is inactive**.  
+  If all dispatchers are still active, the listener cannot be deactivated.
+
+---
+
+#### Customisation
+
+You can override this function to define specific conditions under which your element is allowed to deactivate.
+
+> For example, you might prevent deactivation while a cinematic is playing or require that a secondary puzzle condition be met.
+
+If you want to **preserve the default listener logic**, remember to include a **call to the parent function** (`Call to Parent Function`) when overriding.
+
+> Like `CanActivate`, `CanDeactivate` is a clean and reliable place to introduce additional rules without altering the core deactivation flow.
+
 ## Variables
 ### bIsActive
 ### PuzzleManager
