@@ -241,9 +241,40 @@ If you want to **preserve the default listener logic**, remember to include a **
 > Like `CanActivate`, `CanDeactivate` is a clean and reliable place to introduce additional rules without altering the core deactivation flow.
 
 ## Variables
-### bIsActive
-### PuzzleManager
-### ElementType
-### Listeners
-### Dispatchers
-### AllDispatchersActive
+
+### `bIsActive`
+A `boolean` indicating the current **active state** of the puzzle element.  
+Set to `true` when the element is considered activated.
+
+---
+
+### `PuzzleManager`
+A reference to the **puzzle manager** this element is attached to.  
+Used for calling functions such as `CheckPuzzleCompletion` and notifying the manager of state changes.
+
+---
+
+### `ElementType`
+Defines the **type of puzzle element**.  
+Can be set to either:
+- `Dispatcher`
+- `Listener`  
+This affects how the element interacts with others and how activation/deactivation is handled.
+
+---
+
+### `Listeners`
+An array of **listener elements**, used only when this element is a **dispatcher**.  
+When this element activates or deactivates, it affects each listener in this list.
+
+---
+
+### `Dispatchers`
+An array of **dispatcher elements**, used only when this element is a **listener**.  
+All dispatchers in this list must be active in order for the listener to activate.
+
+---
+
+### `AllDispatchersActive`
+A temporary `boolean` used in the `CanActivate` function (for listeners only).  
+Set to `true` only if **all dispatchers in the list are active**, and used to determine whether the listener is allowed to activate.
