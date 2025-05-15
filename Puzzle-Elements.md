@@ -52,7 +52,7 @@ When called, `Activate` performs the following steps:
 
 ---
 
-#### Customization
+#### Customisation
 
 You **can** override this function, but it is **not recommended** unless necessary.  
 If you choose to override it:
@@ -83,7 +83,7 @@ When called, `Deactivate` performs the following steps:
 
 ---
 
-#### Customization
+#### Customisation
 
 You **can** override this function in your custom elements, but it is **not recommended** in most cases.  
 If you choose to override it:
@@ -109,7 +109,7 @@ Returns a `boolean` indicating whether the puzzle element is **active** (`true`)
 
 ---
 
-#### Customization
+#### Customisation
 
 This function **should not be customised**.  
 Its purpose is to expose a consistent and reliable way to access the element’s active state, and there is no typical need to change or extend its behaviour.
@@ -136,7 +136,7 @@ After this type-specific behaviour, it calls `OnElementActiveStateChanged` on th
 
 ---
 
-#### Customization
+#### Customisation
 
 You can override this function to define custom behaviour upon activation.  
 However, it is **strongly recommended** to call the **parent implementation** (`Call to Parent Function`) before adding your own logic. This preserves:
@@ -168,7 +168,7 @@ After performing the relevant logic, it calls `OnElementActiveStateChanged` on t
 
 ---
 
-#### Customization
+#### Customisation
 
 You can override this function to implement custom deactivation behaviour.  
 If you do, it is **strongly recommended** to call the **parent implementation** (`Call to Parent Function`) first. This ensures:
