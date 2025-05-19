@@ -1,4 +1,4 @@
-## Editor Utility Widgets (EUWs)
+# Description
 
 The Modular Puzzle Framework (MPF) includes **four Editor Utility Widgets** (EUWs) that allow you to create and manage puzzles in a modular way. Each widget serves a specific purpose in the puzzle development workflow:
 
