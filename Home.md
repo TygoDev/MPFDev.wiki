@@ -34,11 +34,11 @@ _Blank **PuzzleFramework** Editor Utility Widget_
 ## Puzzle Managers
 Every puzzle requires a **manager** — an actor responsible for overseeing the puzzle’s core logic and functionality.
 
-To work with a manager:
+To work with a manager you either:
 
-1. Select an existing manager from the **Puzzle Manager to Edit** dropdown, or
-
-2. Add a new **manager** using the **Add Manager** button.
+* Select an existing manager from the **Puzzle Manager to Edit** dropdown<br/>
+**or**
+* Add a new **manager** using the **Add Manager** button.
 
 Clicking **Add Manager** opens a window where you can:
 
