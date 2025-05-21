@@ -16,9 +16,12 @@ Whether you're a beginner or an experienced developer, this documentation will h
 💡 **A more detailed description of all of the framework's core features can be found on the pages to the right**
 
 # Basic Overview
+
 **Getting Started with the Modular Puzzle Framework (MPF)**<br/>
 
 Once the Modular Puzzle Framework (MPF) is installed, you’ll have access to a collection of modular components and example actors that can be used to create your own puzzles. To begin using the framework, navigate to the `EUWs` folder of the plugin, right-clicking on `Puzzle Framework Editor` and selecting **Run Editor Utility Widget**. <br/>
+
+> ⚠️ **Sometimes Unreal Engine does not display plugin folders by default. If you encounter this issue, open the Content Browser, click the Settings button in the top-right corner, and ensure that the checkbox next to "Show Plugin Content" is ticked.**
 
 When opened, the utility displays several key elements:
 
