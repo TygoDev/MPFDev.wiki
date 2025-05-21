@@ -13,7 +13,7 @@ This guide provides detailed explanations of each feature introduced by the fram
 
 Whether you're a beginner or an experienced developer, this documentation will help you make the most of the **Modular Puzzle Framework** in Unreal Engine 5.
 
-💡 **A more detailed description of all of the framework's core features can be found on the pages to the right**
+>💡 **A more detailed description of all of the framework's core features can be found on the pages to the right**
 
 # Basic Overview
 
