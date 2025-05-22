@@ -86,7 +86,7 @@ _Blank **Add Element** pop-up window_
 
 ## Modifying Elements
 
-To edit an element’s properties, use the **Modify Element** button:
+To edit an element’s properties, use the **[Modify Element](https://github.com/TygoDev/MPFDev/wiki/Framework-Development-UI-(Editor-Utility-Widgets)#modify-element)** button:
 
 * Select the in-world element to edit
 
