@@ -92,9 +92,9 @@ To edit an element’s properties, use the **[Modify Element](https://github.com
 
 * Change editable variables directly
 
-* If the element is a [Listener](https://github.com/TygoDev/MPFDev/wiki/Puzzle-Elements#element-types), you can link it to one or more [Dispatchers](https://github.com/TygoDev/MPFDev/wiki/Puzzle-Elements#element-types)
+* If the element is a listener, you can link it to one or more dispatchers
 
-  * All linked [dispatchers ](https://github.com/TygoDev/MPFDev/wiki/Puzzle-Elements#element-types)must be active for the [listener ](https://github.com/TygoDev/MPFDev/wiki/Puzzle-Elements#element-types)to activate
+  * All linked dispatchers must be active for the listener to activate
 
 ![image](https://github.com/user-attachments/assets/6f96d111-62f0-4f89-9315-5094eba56a9f)<br/>
 _**Modify an Element** pop-up window with example element "PE_MovingPlatform" and it's editable variables_
