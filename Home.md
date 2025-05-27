@@ -96,6 +96,8 @@ To edit an element’s properties, use the **[Modify Element](https://github.com
 
   * All linked dispatchers must be active for the listener to activate
 
+> ⚠️ Do not modify an element's values in the standard **details panel**, always do it through the **Modify an Element** button.
+
 ![image](https://github.com/user-attachments/assets/6f96d111-62f0-4f89-9315-5094eba56a9f)<br/>
 _**Modify an Element** pop-up window with example element "PE_MovingPlatform" and it's editable variables_
 
